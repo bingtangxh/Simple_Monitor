@@ -70,7 +70,7 @@
     <Content Include="smalllogo.png" />
     <Content Include="storelogo.png" />
     <Content Include="widelogo.png" />
-    <None Include="Simple Monitor_TemporaryKey.pfx" />
+    <None Include="Simple_Monitor_TemporaryKey.pfx" />
   </ItemGroup>
   <ItemGroup>
     <SDKReference Include="Microsoft.WinJS.1.0, Version=1.0" />
